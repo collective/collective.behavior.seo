@@ -1,6 +1,5 @@
 """Installer for the collective.behavior.seo package."""
 
-from setuptools import find_packages
 from setuptools import setup
 
 
@@ -39,8 +38,16 @@ setup(
     author_email="info@zestsoftware.nl",
     url="https://github.com/collective/collective.behavior.seo",
     license="GPL version 2",
-    packages=find_packages("src"),
-    namespace_packages=["collective", "collective.behavior"],
+    packages=[
+        "collective",
+        "collective.behavior",
+        "collective.behavior.seo",
+        "collective.behavior.seo.behaviors",
+        "collective.behavior.seo.browser",
+        "collective.behavior.seo.controlpanel",
+        "collective.behavior.seo.locales",
+        "collective.behavior.seo.tests",
+    ],
     package_dir={"": "src"},
     include_package_data=True,
     zip_safe=False,
